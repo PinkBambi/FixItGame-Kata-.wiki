@@ -1,0 +1,9 @@
+## What you should follow: ##
+
+* Do not delete if you can help it. If there is something to delete, let the owner of this repository know.
+
+* Do not change anything you are not supposed to. It's annoying to have unnecessary logs.
+
+* Do not forget to leave comments on your changes that actually give valid information of why you made the change, not what you did. Git does that automatically.
+
+* Keep it simple. Do not complicate things. When you have to make it harder delete the easier solutions to make the code more clean. 
